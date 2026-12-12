@@ -1,11 +1,7 @@
-"""Unit tests for the vendored ZITADEL OAuth provider.
+"""Unit tests for the ZITADEL OAuth provider.
 
-Ported from FastMCP's ``tests/server/auth/providers/test_zitadel.py``
-(PrefectHQ/fastmcp#6392), so the vendored copy stays covered against the
-fastmcp release this project resolves. FastMCP's HTTP mocking fixture is not
-available here; the introspection tests hand the provider a shared client on an
-``httpx2.MockTransport`` instead. Delete this file together with
-:mod:`authsome_mcp_proxy.zitadel_provider`.
+The introspection tests hand the provider a shared client on an
+``httpx2.MockTransport``.
 """
 
 import base64

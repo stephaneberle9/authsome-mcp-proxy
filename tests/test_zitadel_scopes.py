@@ -14,8 +14,8 @@ authorization code flow). The introspection payload below has the shape of
 that response; the test pins that the proxy's wiring accepts it, so the two
 jobs can stay on one setting.
 
-Kept apart from ``test_zitadel_provider.py``, which mirrors FastMCP's own test
-module for the vendored provider.
+Kept apart from ``test_zitadel_provider.py``, which covers the provider on its
+own, without the proxy's wiring.
 """
 
 import time

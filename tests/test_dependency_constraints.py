@@ -62,7 +62,7 @@ class TestPublishedDependencyConstraints:
         assert not specifier.contains("4.0.7")
 
     def test_fastmcp_before_4_1_0_is_excluded(self):
-        """The vendored ZITADEL provider needs 4.1.0.
+        """The ZITADEL provider needs 4.1.0.
 
         It binds introspected tokens to the proxy's client ID through
         ``IntrospectionTokenVerifier(audience=...)``, which fastmcp 4.1.0

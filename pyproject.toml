@@ -28,7 +28,7 @@ dependencies = [
     #   4.0.6 keeps Google access tokens out of request URLs, and 4.0.8 revokes
     #   the upstream refresh token instead of sending the proxy's own token
     #   upstream.
-    # - 4.1.0 rather than 4.0.8 for the vendored ZITADEL provider
+    # - 4.1.0 rather than 4.0.8 for the ZITADEL provider
     #   (authsome_mcp_proxy.zitadel_provider): it binds introspected tokens to
     #   the proxy's client ID through IntrospectionTokenVerifier(audience=...),
     #   which 4.1.0 added. 4.0.x raises TypeError when the provider is built.

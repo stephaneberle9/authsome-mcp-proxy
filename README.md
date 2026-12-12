@@ -376,11 +376,10 @@ there unchanged, the reserved `urn:zitadel:iam:…` ones included, so
 audience scopes can be listed like any other.
 
 > [!NOTE]
-> No FastMCP release ships a ZITADEL provider yet. The proxy carries a
-> copy of the one proposed upstream in
-> [PrefectHQ/fastmcp#6392](https://github.com/PrefectHQ/fastmcp/pull/6392)
-> until one does, so the setup above is the same as it will be with
-> FastMCP's own.
+> FastMCP has no ZITADEL provider and does not plan one
+> ([PrefectHQ/fastmcp#6383](https://github.com/PrefectHQ/fastmcp/issues/6383)).
+> The proxy brings its own: FastMCP's `OIDCProxy` with token
+> introspection, set up for ZITADEL as described above.
 
 ## IdP as authorization server
 

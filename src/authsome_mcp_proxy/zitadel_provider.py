@@ -1,19 +1,11 @@
-"""ZITADEL OAuth provider, vendored from FastMCP.
+"""ZITADEL OAuth provider.
 
-Vendored copy of ``fastmcp.server.auth.providers.zitadel``, proposed upstream
-in PrefectHQ/fastmcp#6392 (Apache-2.0, like this project). No FastMCP release
-ships it yet, and a git dependency on a FastMCP fork would keep this package
-off PyPI, so the module lives here until a FastMCP release includes it. Then
-this file goes, :mod:`authsome_mcp_proxy.inbound_auth` imports
-``ZitadelProvider`` from FastMCP instead, and the ``fastmcp`` floor in
-``pyproject.toml`` rises to that release. Until then, keep the code below
-identical to the upstream module (import order aside), so that swap stays a
-pure import change. It needs FastMCP 4.1.0, which added the ``audience``
+FastMCP does not ship a ZITADEL provider and will not: its maintainers declined
+one (PrefectHQ/fastmcp#6383, closed as not planned) and point ZITADEL users to
+``OIDCProxy`` with ``IntrospectionTokenVerifier``. ``ZitadelProvider`` is that
+combination, packaged with the ZITADEL specifics, and is maintained here as
+part of this project. It needs FastMCP 4.1.0, which added the ``audience``
 parameter of ``IntrospectionTokenVerifier``; that is the declared floor.
-
-Upstream module docstring:
-
-ZITADEL OAuth provider for FastMCP.
 
 This module provides a ZITADEL integration that fronts a static ZITADEL web
 application with FastMCP's OAuth proxy. MCP clients register with FastMCP
@@ -27,7 +19,7 @@ application behind the OAuth proxy is the robust choice.
 Example:
     ```python
     from fastmcp import FastMCP
-    from fastmcp.server.auth.providers.zitadel import ZitadelProvider
+    from authsome_mcp_proxy.zitadel_provider import ZitadelProvider
 
     auth = ZitadelProvider(
         domain="https://my-instance-abc123.zitadel.cloud",
@@ -94,7 +86,7 @@ class ZitadelProvider(OIDCProxy):
     Example:
         ```python
         from fastmcp import FastMCP
-        from fastmcp.server.auth.providers.zitadel import ZitadelProvider
+        from authsome_mcp_proxy.zitadel_provider import ZitadelProvider
 
         auth = ZitadelProvider(
             domain="https://my-instance-abc123.zitadel.cloud",

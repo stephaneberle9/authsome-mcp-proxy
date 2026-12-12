@@ -4,9 +4,8 @@ This module dispatches ``WebConfig.inbound_auth_provider`` to the matching FastM
 auth provider class. The proxy itself stays IdP-agnostic -- per-IdP quirks
 (Cognito's ``client_id`` claim validation, Azure's scope prefixing, Google's
 opaque-token handling, Keycloak's native DCR support, etc.) live inside
-the FastMCP provider classes -- or, for ZITADEL, in the provider vendored from
-FastMCP in :mod:`authsome_mcp_proxy.zitadel_provider` until a FastMCP release
-ships it.
+the FastMCP provider classes -- or, for ZITADEL, for which FastMCP has no
+provider, in :mod:`authsome_mcp_proxy.zitadel_provider`.
 
 The provider decides which of two roles the proxy takes:
 

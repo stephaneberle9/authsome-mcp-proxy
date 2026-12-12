@@ -142,7 +142,7 @@ async def test_cognito_switch_reaches_the_metadata_too(enable_cimd):
 @pytest.mark.asyncio
 @pytest.mark.parametrize("enable_cimd", [True, False])
 async def test_zitadel_switch_reaches_the_metadata_too(enable_cimd):
-    """The vendored ZITADEL provider is built for real here, so this also
+    """The ZITADEL provider is built for real here, so this also
     proves the keywords :func:`build_inbound_auth` passes match its signature
     on the fastmcp release in use."""
     metadata = await _metadata(
